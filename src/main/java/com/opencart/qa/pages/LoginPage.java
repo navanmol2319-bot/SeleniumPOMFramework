@@ -21,7 +21,7 @@ public class LoginPage {
 		this.driver = driver;
 	eleUtil = new ElementUtil(driver);	
 	}
-	//3.private By locator :PO -object repo
+	//3.private By locator :PO -object repositary
 	
 	private final By emailId = By.id("input-email");
 	private  final By password = By.id("input-password");
@@ -30,7 +30,7 @@ public class LoginPage {
 	private  final  By registerLink = By.linkText("Register");
 	
 	//4. public page actions/methods:
-	@Step("getting login page title value...")
+	@Step("getting login page title ......")
 	public String getLoginPageTitle() {
 		String actTitle = eleUtil.waitForTitleIs(AppConstants.LOGIN_PAGE_TITLE, AppConstants.SHORT_TIME_OUT);
 	    System.out.println("Login Page title :" +actTitle);
